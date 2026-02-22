@@ -1,0 +1,142 @@
+{%load static%}
+      <main>
+        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,700;1,200&family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+    <link href="/static/css/tooplate-kool-form-pack.css" rel="stylesheet">
+
+          <header class="site-header">
+            <div class="container" style="width: 100%;">
+                <div class="row justify-content-between">
+
+                    <div class="col-lg-12 col-12 d-flex">
+                        <a class="site-header-text d-flex justify-content-center align-items-center me-auto" href="{%url 'home'%}">
+                            <i class="bi-box"></i>
+                            <span>AI Chatbot</span>
+                        </a>
+                            <span class="site-header-text d-flex justify-content-center align-items-center me-auto" style="margin-left: 0%;">
+                             Welcome &nbsp;&nbsp;{{request.session.user_name}}
+                            </span>
+                        
+
+                        <ul class="social-icon d-flex justify-content-center align-items-center mx-auto">
+                            <span class="text-white me-4 d-none d-lg-block">Stay Connected With AI</span>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-instagram"></a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-twitter"></a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-whatsapp"></a>
+                            </li>
+                        </ul>
+                        <style>
+                            .login-button {
+                                /* display: inline-block; */
+                                font-size: 14px;
+                                background-color: rgb(245, 111, 87);
+                                background-size: 300% 100%;
+                                color: #fff;
+                                text-decoration: none;
+                                border: 2px solid #000;
+                                border-radius: 25px;
+                                padding: 8px 16px;
+                                /* margin-top: 0%; */
+                                /* margin-bottom:20px; */
+                            
+                                transition: background-position 0.5s ease, transform 0.3s ease;
+                            }
+                        
+                            .login-button:hover {
+                                background-position: right center;
+                                transform: scale(1.05);
+                                border-color: red;
+                                background:rgb(254, 253, 253) ;
+                                color:#000;
+                            }
+                        </style>
+                        
+                            <!-- {% if user.is_authenticated %}
+                               <div style="margin-top:2px; text-align: center;">
+                               <a href="{% url 'logout' %}" class="login-button">
+                                login</a><i class="bi bi-arrow-right ms-2"></i>
+                            {% else %}
+                                
+                            <div style="margin-top:2px; text-align: center;">
+                            <a href="{% url 'login' %}" class="login-button">
+                           login</a><i class="bi bi-arrow-right ms-2"></i>
+
+                            {%endif%} -->
+                            <div style="margin-top:2px; text-align: center;">
+                                {% if request.session.user_name%}
+                                    <a href="{% url 'logout' %}" class="login-button">
+                                        Logout <i class="bi bi-box-arrow-right ms-2"></i>
+                                    </a>
+                                {% else %}
+                                    <a href="{% url 'login' %}" class="login-button">
+                                        Login <i class="bi bi-box-arrow-in-right ms-2"></i>
+                                    </a>
+                                {% endif %}
+                            </div>
+                            
+                            
+                            
+                        
+                        
+                        
+
+        <a class="bi-list offcanvas-icon" data-bs-toggle="offcanvas" href="#offcanvasMenu" role="button" aria-controls="offcanvasMenu"></a>
+                        
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" style="background-color:rgba(27, 26, 26, 0.852); border-color: orangered;">                
+            <div class="offcanvas-header">                    
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            
+            <div class="offcanvas-body d-flex flex-column justify-content align-items-center ;" >
+                <img src="/static/images/chat8.jpg" alt="" style="border-radius:57%;">
+                <nav style="padding-top: 90px;">
+                    <ul>
+                        <li>
+                            <a class="active" href="{% url 'login'%}">Login Form</a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'account'%}">Create an account</a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'password'%}">Password Reset</a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'home'%}">ChatBot</a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'contact'%}">Contact Form</a>
+                        </li>
+                        <li>
+                        </li>
+                    </ul>
+                
+                </nav>
+            </div>
+            
+        </div>
+
+</main>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+

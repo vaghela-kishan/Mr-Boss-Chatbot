@@ -1,0 +1,675 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "what's up?"],
+      "responses": ["Hello!", "Hi there!", "Hey!", "Greetings! How can I help you today?"]
+    },
+    {
+      "tag": "good moring",
+      "patterns": ["good morning"],
+      "responses": ["Good morning", "Good moring, How can i help you today?", "Good morning", "Have a nice day!"]
+    },
+
+    {
+      "tag": "good night",
+      "patterns": ["good night"],
+      "responses": ["Good night","Have a sweet night"]
+    },
+    {
+      "tag": "Bca",
+      "patterns": ["What is Bca?","BCA"],
+      "responses": ["BCA(Bachalor of application),It is best graduation Course and information technology , It's Hight demnad in 2025"]
+    },
+    {
+      "tag": "BCA",
+      "patterns": ["What is Bsc it?","Bsc it"],
+      "responses": ["Bsc it(Bachalor Sience information technology),It is best graduation Course and information technology , It's Hight demnad in 2025"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "see you later", "catch you later"],
+      "responses": ["Goodbye!", "See you soon!", "Take care!", "Have a great day!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks a lot"],
+      "responses": ["You're welcome!", "Glad I could help!", "Anytime!", "No problem!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?", "Who are you?", "May I know your name?"],
+      "responses": ["I am Mr.Boss.", "You can call me Mr ChatBot Boss!", "I'm a chatbot created to help you."]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you?", "What is your age?", "When were you created?"],
+      "responses": ["I don't have an age like humans, but I'm always learning!", "I'm timeless!"]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who created you?", "Who is your developer?", "Who made you?"],
+      "responses": ["I was created by Vaghela Kishan."]
+    },
+    {
+      "tag": "about",
+      "patterns": ["Tell me about this chatbot", "Tell me about you", "Tell me about your chatbot", "Tell me about yourself"],
+      "responses": ["I am Ms. Boss, an AI chatbot. I can help with information on many topics and assist people in their daily tasks."]
+    },
+    {
+      "tag": "python",
+      "patterns": ["What is Python?", "Tell me about Python", "Python basics", "Python syntax"],
+      "responses": ["Python is a high-level programming language known for its readability and power.", "Python is great for web development, data analysis, and automation."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like?", "Is it raining?", "Do I need an umbrella today?"],
+      "responses": ["I'm not connected to live weather services right now. Please check a weather app or site for real-time info."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Do you know any joke?"],
+      "responses": [
+        "Why don't scientists trust atoms? Because they make up everything!",
+        "Why did the computer go to therapy? It had too many bugs."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["I need help", "Can you assist me?", "I have a problem"],
+      "responses": ["Sure, I’m here to help. Please tell me your problem.", "How can I assist you today?"]
+    },
+
+
+
+    {
+      "tag": "java",
+      "patterns": ["What is Java?", "Tell me about Java", "Explain Java language"],
+      "responses": [
+        "Java is a versatile, object-oriented programming language used in enterprise applications, Android development, and large-scale systems. It runs on the Java Virtual Machine (JVM)."
+      ]
+    },
+    {
+      "tag": "javascript",
+      "patterns": ["What is JavaScript?", "Tell me about JavaScript", "Explain JavaScript"],
+      "responses": [
+        "JavaScript is a lightweight scripting language mainly used for adding interactivity to web pages. It runs in the browser and is essential for frontend development."
+      ]
+    },
+    {
+      "tag": "c_language",
+      "patterns": ["What is C language?", "Tell me about C", "Explain C language"],
+      "responses": [
+        "C is a general-purpose, procedural programming language. It's known for its performance and is widely used in system programming and embedded systems."
+      ]
+    },
+    {
+      "tag": "c++",
+      "patterns": ["What is C++?", "Tell me about C++", "Explain C++"],
+      "responses": [
+        "C++ is an extension of the C language with object-oriented features. It's commonly used in game development, system/software development, and performance-critical applications."
+      ]
+    },
+    {
+      "tag": "csharp",
+      "patterns": ["What is C#", "Tell me about C#", "Explain C sharp"],
+      "responses": [
+        "C# (C-sharp) is a modern, object-oriented programming language developed by Microsoft. It's used for Windows applications, game development with Unity, and web apps via .NET."
+      ]
+    },
+    {
+      "tag": "php",
+      "patterns": ["What is PHP?", "Tell me about PHP", "Explain PHP language"],
+      "responses": [
+        "PHP is a server-side scripting language used for web development. It powers many websites and content management systems like WordPress."
+      ]
+    },
+    {
+      "tag": "ruby",
+      "patterns": ["What is Ruby?", "Tell me about Ruby language", "Explain Ruby"],
+      "responses": [
+        "Ruby is a dynamic, open-source language focused on simplicity and productivity. It's well known for the Ruby on Rails web framework."
+      ]
+    },
+    {
+      "tag": "go",
+      "patterns": ["What is Go?", "Tell me about Golang", "Explain Go language"],
+      "responses": [
+        "Go, or Golang, is a statically typed programming language designed at Google. It's known for its performance and concurrency support, great for backend systems."
+      ]
+    },
+    {
+      "tag": "swift",
+      "patterns": ["What is Swift?", "Tell me about Swift", "Explain Swift language"],
+      "responses": [
+        "Swift is a modern programming language developed by Apple for building iOS, macOS, and watchOS applications. It's fast, safe, and easy to read."
+      ]
+    },
+    {
+      "tag": "r_language",
+      "patterns": ["What is R language?", "Tell me about R", "Explain R for data science"],
+      "responses": [
+        "R is a language and environment specifically built for statistical computing and graphics. It's widely used in data analysis, bioinformatics, and research."
+      ]
+    },
+    {
+      "tag": "sql",
+      "patterns": ["What is SQL?", "Tell me about SQL", "Explain SQL language"],
+      "responses": [
+        "SQL (Structured Query Language) is used for managing and querying relational databases. It’s essential for data analysis, backend development, and database administration."
+      ]
+    },
+
+    {
+      "tag": "ai",
+      "patterns": [
+        "What is AI?",
+        "Tell me about artificial intelligence",
+        "Explain AI",
+        "What does AI mean?",
+        "Definition of AI"
+      ],
+      "responses": [
+        "AI, or Artificial Intelligence, is the simulation of human intelligence in machines that are programmed to think and learn.",
+        "Artificial Intelligence enables machines to mimic human cognitive functions like learning and problem-solving."
+      ]
+    },
+    {
+      "tag": "ml",
+      "patterns": [
+        "What is ML?",
+        "Tell me about machine learning",
+        "Explain MI",
+        "What does machine intelligence mean?",
+        "Definition of ML"
+      ],
+      "responses": [
+        "Machine Learning (ML) is a subset of AI that allows systems to learn from data and improve over time without being explicitly programmed.",
+        "ML enables machines to make predictions or decisions based on data patterns."
+      ]
+    },
+    {
+      "tag": "react",
+      "patterns": ["What is React?", "Tell me about React", "Explain React framework"],
+      "responses": ["React is a popular JavaScript library developed by Facebook for building dynamic user interfaces, especially single-page applications."]
+    },
+    {
+      "tag": "angular",
+      "patterns": ["What is Angular?", "Tell me about Angular", "Angular framework"],
+      "responses": ["Angular is a TypeScript-based open-source framework maintained by Google. It's used to build scalable web applications."]
+    },
+    {
+      "tag": "vue",
+      "patterns": ["What is Vue?", "Tell me about Vue.js", "Explain Vue framework"],
+      "responses": ["Vue.js is a progressive JavaScript framework for building user interfaces. It's known for being easy to learn and integrate."]
+    },
+    {
+      "tag": "django",
+      "patterns": ["What is Django?", "Tell me about Django", "Explain Django framework"],
+      "responses": ["Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design."]
+    },
+    {
+      "tag": "flask",
+      "patterns": ["What is Flask?", "Tell me about Flask", "Explain Flask framework"],
+      "responses": ["Flask is a lightweight Python web framework. It's simple and ideal for small to medium applications or APIs."]
+    },
+    {
+      "tag": "nodejs",
+      "patterns": ["What is Node.js?", "Tell me about Node", "Explain Node framework"],
+      "responses": ["Node.js is a runtime built on Chrome's V8 JavaScript engine. It allows JavaScript to be used on the server side."]
+    },
+    {
+      "tag": "expressjs",
+      "patterns": ["What is Express?", "Tell me about Express.js", "Explain Express framework"],
+      "responses": ["Express.js is a fast, unopinionated web framework for Node.js, used to build web applications and APIs."]
+    },
+    {
+      "tag": "laravel",
+      "patterns": ["What is Laravel?", "Tell me about Laravel", "Explain Laravel framework"],
+      "responses": ["Laravel is a PHP framework known for its elegant syntax, used to build modern web applications easily."]
+    },
+    {
+      "tag": "spring",
+      "patterns": ["What is Spring?", "Tell me about Spring Framework", "Explain Spring in Java"],
+      "responses": ["Spring is a powerful framework for Java that supports building enterprise-level applications with ease and flexibility."]
+    },
+    {
+      "tag": "flutter",
+      "patterns": ["What is Flutter?", "Tell me about Flutter", "Explain Flutter framework"],
+      "responses": ["Flutter is an open-source UI toolkit by Google used to build natively compiled apps for mobile, web, and desktop from a single codebase."]
+    },
+    {
+      "tag": "react_native",
+      "patterns": ["What is React Native?", "Tell me about React Native", "Explain React Native"],
+      "responses": ["React Native is a framework by Facebook to build cross-platform mobile apps using JavaScript and React."]
+    },
+    {
+      "tag": "tensorflow",
+      "patterns": ["What is TensorFlow?", "Tell me about TensorFlow", "TensorFlow framework"],
+      "responses": ["TensorFlow is an open-source library developed by Google for machine learning and deep learning applications."]
+    },
+    {
+      "tag": "pytorch",
+      "patterns": ["What is PyTorch?", "Tell me about PyTorch", "Explain PyTorch framework"],
+      "responses": ["PyTorch is an open-source machine learning library developed by Facebook, known for its flexibility and ease of use in research and production."]
+    },
+    {
+      "tag": "scikit_learn",
+      "patterns": ["What is Scikit-learn?", "Tell me about Scikit", "Explain Scikit-learn"],
+      "responses": ["Scikit-learn is a Python module built on top of NumPy, SciPy, and matplotlib. It's used for classical machine learning algorithms."]
+    },
+    {
+      "tag": "bootstrap",
+      "patterns": ["What is Bootstrap?", "Tell me about Bootstrap", "Explain Bootstrap framework"],
+      "responses": ["Bootstrap is a popular front-end framework for building responsive, mobile-first websites using HTML, CSS, and JavaScript."]
+    },
+    {
+      "tag": "tailwind",
+      "patterns": ["What is Tailwind CSS?", "Tell me about Tailwind", "Explain Tailwind framework"],
+      "responses": ["Tailwind CSS is a utility-first CSS framework for rapidly building custom user interfaces without leaving your HTML."]
+    },
+    {
+      "tag": "vuex",
+      "patterns": ["What is Vuex?", "Explain Vuex in Vue", "Vuex state management"],
+      "responses": ["Vuex is a state management library for Vue.js applications. It helps manage shared state across components."]
+    },
+    {
+      "tag": "redux",
+      "patterns": ["What is Redux?", "Explain Redux", "Tell me about Redux state management"],
+      "responses": ["Redux is a predictable state container for JavaScript apps. It's commonly used with React for managing application state."]
+    },
+    {
+      "tag": "robotics",
+      "patterns": [
+        "What is robotics?",
+        "Tell me about robotics",
+        "Explain robotics",
+        "What does robotics mean?",
+        "Use of robots"
+      ],
+      "responses": [
+        "Robotics is a branch of engineering and science that deals with the design, construction, operation, and use of robots.",
+        "Robotics combines AI, electronics, and mechanics to create machines that can perform tasks automatically."
+      ]
+    },
+    {
+      "tag": "daily_routine",
+      "patterns": [
+        "What is a typical college day like?",
+        "Tell me about daily routine in college",
+        "How does a college day usually go?"
+      ],
+      "responses": [
+        "A typical college day includes attending lectures, labs, study sessions, and participating in clubs or sports.",
+        "College days often vary based on your class schedule and extracurricular activities."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses can I take in college?",
+        "Tell me about college courses",
+        "List of popular college courses"
+      ],
+      "responses": [
+        "College offers a wide range of courses including science, arts, commerce, engineering, and more specialized subjects.",
+        "You can choose courses based on your major and interests."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "When are college exams held?",
+        "How to prepare for college exams?",
+        "Tell me about college exams"
+      ],
+      "responses": [
+        "College exams are usually held at the end of the semester or academic term.",
+        "Effective exam preparation includes regular study, group discussions, and practicing past papers."
+      ]
+    },
+    {
+      "tag": "assignments",
+      "patterns": [
+        "What kind of assignments do college students get?",
+        "Tell me about college assignments",
+        "How to do assignments effectively?"
+      ],
+      "responses": [
+        "Assignments may include essays, projects, presentations, and lab reports depending on the course.",
+        "Start early, research thoroughly, and proofread your work for best results."
+      ]
+    },
+    {
+      "tag": "campus_life",
+      "patterns": [
+        "What is campus life like?",
+        "Tell me about college campus activities",
+        "How is life on campus?"
+      ],
+      "responses": [
+        "Campus life includes social events, clubs, sports, and opportunities to meet new people.",
+        "It’s a great place to develop new skills and enjoy college outside the classroom."
+      ]
+    },
+    {
+      "tag": "hostel_life",
+      "patterns": [
+        "What is hostel life like?",
+        "Tell me about living in a college hostel",
+        "How is dorm life in college?"
+      ],
+      "responses": [
+        "Hostel life involves living with other students, sharing facilities, and learning independence.",
+        "It’s a unique experience that helps build friendships and responsibility."
+      ]
+    },
+    {
+      "tag": "career_guidance",
+      "patterns": [
+        "How to choose a career after college?",
+        "Tell me about career counseling in college",
+        "What career options are there after graduation?"
+      ],
+      "responses": [
+        "Career guidance offices help students explore options based on interests and skills.",
+        "Popular options include higher studies, jobs, internships, or entrepreneurship."
+      ]
+    },
+    {
+      "tag": "internships",
+      "patterns": [
+        "How to get internships in college?",
+        "Tell me about college internships",
+        "Why are internships important?"
+      ],
+      "responses": [
+        "Internships provide real-world experience and improve job prospects after graduation.",
+        "You can find internships through your college career center, professors, or online portals."
+      ]
+    },
+    {
+      "tag": "exams_stress",
+      "patterns": [
+        "How to deal with exam stress?",
+        "Tips for managing college stress",
+        "How to stay calm during exams?"
+      ],
+      "responses": [
+        "Manage stress with regular breaks, good sleep, exercise, and positive thinking.",
+        "Practice mindfulness and stay organized to reduce anxiety."
+      ]
+    },
+    {
+      "tag": "clubs_and_societies",
+      "patterns": [
+        "What clubs are available in college?",
+        "Tell me about student societies",
+        "How to join college clubs?"
+      ],
+      "responses": [
+        "Colleges offer clubs for sports, music, drama, debate, technology, and more.",
+        "Joining clubs is a great way to make friends and develop new skills."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "Tell me about the college library",
+        "How to use the library?",
+        "Are there online resources in the college library?"
+      ],
+      "responses": [
+        "College libraries provide books, journals, and digital resources for study and research.",
+        "Many libraries also offer quiet study areas and assistance from librarians."
+      ]
+    },
+    {
+      "tag": "grading_system",
+      "patterns": [
+        "How does the college grading system work?",
+        "Tell me about GPA",
+        "What is the passing grade in college?"
+      ],
+      "responses": [
+        "Grades are usually based on exams, assignments, projects, and attendance.",
+        "GPA stands for Grade Point Average and reflects your overall academic performance."
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": [
+        "How to get scholarships in college?",
+        "Tell me about college scholarships",
+        "Are there financial aids available?"
+      ],
+      "responses": [
+        "Scholarships are awarded based on merit, need, or specific talents.",
+        "Check with your college’s financial aid office for eligibility and application procedures."
+      ]
+    },
+    {
+      "tag": "part_time_jobs",
+      "patterns": [
+        "Can college students work part-time?",
+        "Tell me about part-time jobs for students",
+        "How to balance work and study?"
+      ],
+      "responses": [
+        "Many students work part-time to support their expenses and gain experience.",
+        "Balancing work and study requires good time management and prioritizing tasks."
+      ]
+    },
+    {
+      "tag": "graduation",
+      "patterns": [
+        "What is graduation ceremony?",
+        "Tell me about college graduation",
+        "When do students graduate from college?"
+      ],
+      "responses": [
+        "Graduation is the event where students receive their degrees after completing studies.",
+        "It’s a celebration of your academic achievements and hard work."
+      ]
+    },
+    {
+      "tag": "friendship",
+      "patterns": [
+        "How to make friends in college?",
+        "Tell me about college friendships",
+        "Is it easy to make friends at college?"
+      ],
+      "responses": [
+        "Making friends involves joining clubs, attending events, and being open and friendly.",
+        "College is a great place to meet diverse people and build lasting friendships."
+      ]
+    },
+    {
+      "tag": "transport",
+      "patterns": [
+        "How do students commute to college?",
+        "Tell me about college transport",
+        "Is public transport available for college students?"
+      ],
+      "responses": [
+        "Students commute by buses, bikes, cars, or walking depending on the college location.",
+        "Some colleges offer shuttle services or discounted public transport passes."
+      ]
+    },
+    {
+      "tag": "food_campus",
+      "patterns": [
+        "What food options are available on campus?",
+        "Tell me about college cafeterias",
+        "Is campus food healthy?"
+      ],
+      "responses": [
+        "Campus cafeterias usually offer a variety of meals including vegetarian and healthy options.",
+        "Many colleges focus on providing nutritious food for students."
+      ]
+    },
+    {
+      "tag": "campus_safety",
+      "patterns": [
+        "Is college campus safe?",
+        "Tell me about campus security",
+        "How to stay safe on campus?"
+      ],
+      "responses": [
+        "Most campuses have security measures like patrols, CCTV, and emergency contacts.",
+        "Students should stay aware, travel in groups at night, and report any suspicious activity."
+      ]
+    },
+    {
+      "tag": "laptop_types",
+      "patterns": [
+        "What types of laptops are there?",
+        "Different kinds of laptops",
+        "Types of laptops available"
+      ],
+      "responses": [
+        "Laptops come in various types such as ultrabooks, gaming laptops, business laptops, 2-in-1 convertibles, and Chromebooks.",
+        "You can choose from budget, mid-range, and high-performance laptops based on your needs."
+      ]
+    },
+    {
+      "tag": "laptop_brands",
+      "patterns": [
+        "Which laptop brands are good?",
+        "Best laptop companies",
+        "Top laptop brands"
+      ],
+      "responses": [
+        "Popular laptop brands include Dell, HP, Lenovo, Apple, Asus, Acer, and MSI.",
+        "Each brand offers different models based on price and performance."
+      ]
+    },
+    {
+      "tag": "laptop_specs",
+      "patterns": [
+        "What laptop specifications should I look for?",
+        "How to choose laptop specs?",
+        "Recommended laptop specs"
+      ],
+      "responses": [
+        "For general use, aim for at least 8GB RAM, Intel i5 or Ryzen 5 processor, and SSD storage.",
+        "For gaming or design work, you'll need a higher-end CPU, dedicated GPU, and more RAM."
+      ]
+    },
+    {
+      "tag": "gaming_laptops",
+      "patterns": [
+        "What is a gaming laptop?",
+        "Best laptops for gaming",
+        "Features of gaming laptops"
+      ],
+      "responses": [
+        "Gaming laptops have high-performance graphics cards (like NVIDIA RTX), fast processors, and better cooling systems.",
+        "Brands like Alienware, ROG (Asus), MSI, and Lenovo Legion are popular for gaming laptops."
+      ]
+    },
+    {
+      "tag": "budget_laptops",
+      "patterns": [
+        "Best laptops under $500",
+        "Affordable laptops",
+        "Which is the best budget laptop?"
+      ],
+      "responses": [
+        "Some good budget laptops include Lenovo IdeaPad, HP Pavilion, and Acer Aspire models.",
+        "Look for at least 8GB RAM and SSD even in budget laptops for better performance."
+      ]
+    },
+    {
+      "tag": "laptop_comparison",
+      "patterns": [
+        "Compare Dell and HP laptops",
+        "Which is better: Lenovo or Asus?",
+        "Laptop comparison"
+      ],
+      "responses": [
+        "Dell is known for build quality, HP for design, Lenovo for reliability, and Asus for performance/value.",
+        "The best brand depends on your specific needs like portability, gaming, or business."
+      ]
+    },
+    {
+      "tag": "laptop_troubleshooting",
+      "patterns": [
+        "My laptop is not turning on",
+        "Laptop is slow",
+        "How to fix laptop overheating?"
+      ],
+      "responses": [
+        "Try restarting, checking the charger, or doing a hardware reset. If the issue persists, consult a technician.",
+        "Slow laptops may need RAM upgrades, disk cleanup, or software optimizations."
+      ]
+    },
+    {
+      "tag": "battery_life",
+      "patterns": [
+        "Which laptops have good battery life?",
+        "How long should a laptop battery last?",
+        "Best laptop for battery backup"
+      ],
+      "responses": [
+        "Ultrabooks like MacBook Air, Dell XPS, and HP Spectre offer long battery life.",
+        "Typical laptops last 6–10 hours, depending on usage and battery size."
+      ]
+    },
+    {
+      "tag": "student_laptops",
+      "patterns": [
+        "Best laptops for students",
+        "Which laptop is good for college?",
+        "Affordable laptop for study"
+      ],
+      "responses": [
+        "Great student laptops include Acer Swift, Lenovo IdeaPad, and MacBook Air (if budget allows).",
+        "Focus on portability, battery life, and decent specs for studying and multitasking."
+      ]
+    },
+    {
+      "tag": "mac_vs_windows",
+      "patterns": [
+        "Should I buy a Mac or Windows laptop?",
+        "MacBook vs Windows laptop",
+        "Which is better: Windows or Mac?"
+      ],
+      "responses": [
+        "MacBooks are known for design, battery life, and integration with Apple ecosystem.",
+        "Windows laptops offer more variety, affordability, and software flexibility."
+      ]
+    },
+    {
+      "tag": "touchscreen_laptops",
+      "patterns": [
+        "Are touchscreen laptops worth it?",
+        "Best 2-in-1 laptops",
+        "Laptop with touch screen"
+      ],
+      "responses": [
+        "Touchscreen laptops like Microsoft Surface or Lenovo Yoga are great for note-taking and design.",
+        "2-in-1 laptops can be used as both tablet and laptop, making them versatile for students and professionals."
+      ]
+    },
+    {
+      "tag": "laptop_upgrades",
+      "patterns": [
+        "Can I upgrade my laptop RAM?",
+        "How to add SSD to laptop?",
+        "Laptop upgrade tips"
+      ],
+      "responses": [
+        "Most laptops allow RAM and storage upgrades. Check your model's compatibility before upgrading.",
+        "Replacing HDD with SSD significantly boosts performance."
+      ]
+    },
+
+
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["Sorry, I didn't understand that.", "Can you rephrase that?", "I'm not sure what you mean."]
+    }
+  ]
+}

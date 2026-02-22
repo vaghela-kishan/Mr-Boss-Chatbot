@@ -1,0 +1,353 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mr.Boss Chatbot</title>
+
+  <!-- Font Awesome and Google Icons -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* chatbot's image's width and height to give */
+    .AI {
+      width: 130px;
+      height: 120px;
+    }
+     /* container of user and chatbot chat' */
+    .chat-container {  
+      width: 500px;
+      max-width: 600px;
+      height: 100vh;
+      min-height: 500px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(202, 185, 185, 0.1);
+      border: 1px solid #e9dede;
+      display: flex;
+      flex-direction: column;
+      margin-left: 60%;
+      margin-top: 100px;
+    }
+     /* chatbot heder's all properties give to here */
+    .chat-header {
+      background-color: black;
+      border-bottom: 1px solid #090000;
+      font-size: 13px;
+      color: white;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      height: 85px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+  
+    }
+
+    .chat-header img {
+      height:75px;
+    }
+
+    .chat-header span {
+      font-size: 25px;
+      padding-left: 20px;
+    }
+
+    .chat-body {
+      padding: 10px;
+      overflow-y: auto;
+      flex-grow: 1;
+      border-radius: 10px;
+      scroll-behavior: smooth;
+    }
+
+    .chat-footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+    }
+
+    #user-input {
+      width: 85%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+    }
+
+    #send-btn {
+      border: none;
+      padding:1px;
+      border-radius:100px;
+      background:None;
+      /* color: white; */
+      cursor: pointer;
+      color: white;
+      font-size:27px;
+    }
+
+    #send-btn:hover {
+color:green
+    }
+
+    #send-btn i {
+      pointer-events: none;
+    }
+
+    .chat-message {
+      padding: 10px;
+      border-radius: 10px;
+      margin: 5px;
+      word-wrap: break-word;
+      max-width: 50%;
+      
+    }
+
+    .chat-message.user {
+      background-color: #cacacc;
+      color: #080808;
+      text-align: right;
+      margin-left: auto;
+      margin-right: 10px;
+    }
+
+    .chat-message.bot {
+      background-color: #4CAF50;
+      color: white;
+      text-align: left;
+      margin-left: 10px;
+      margin-right: auto;
+      animation: fadeInUp 1s ease;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media only screen and (max-width: 768px) {
+      .chat-container {
+        max-width: 90%;
+        margin: 20px auto;
+      }
+
+      #user-input {
+        width: 65%;
+      }
+
+      #send-btn {
+        width: 30%;
+      }
+    }
+
+    @media only screen and (max-width: 480px) {
+      .chat-container {
+        max-width: 100%;
+        padding: 10px;
+      }
+
+      #user-input {
+        width: 60%;
+        margin-left: 4px;
+      }
+
+      #send-btn {
+        width:20px;
+      }
+    }
+  </style>
+  <style>body.dark-mode {
+    background-color: #121212;
+    color: white;
+  }
+  
+  body.dark-mode .chat-container {
+    background-color: #1e1e1e;
+    border-color:whitesmoke;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  }
+  
+  /* body.dark-mode .chat-header {
+    background-color: #0c0c0c;
+    border-bottom: 1px solid #444;
+  } */
+  
+  body.dark-mode .chat-footer {
+    background-color: #1e1e1e;
+  }
+  body.dark-mode #user-input {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+  }
+  
+  body.dark-mode .chat-message.user {
+    background-color: #2567e2;
+  }
+  
+  body.dark-mode .chat-message.bot {
+    background-color: #388e3c;
+  }
+  </style>
+</head>
+
+  <div class="chat-container" style="width:705px; height:800px; margin-top:150px;">
+    <div class="chat-header" style="width:697px; padding:20px; margin-left:-9.5px;">
+      <img src="{% static 'images/AI.jpg' %}" alt="AI" class="AI" />
+      <span style="margin-left: 25px;">Mr.  Boss</span> <span style="margin-left:0%;padding-left:10px;"> Chatbot</span>
+      <button id="dark-toggle" style="
+  margin-left: auto;
+  cursor: pointer;
+  background-color: black;
+  font-size: 20px;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+">
+  🌙
+</button>
+
+      
+      
+    </div>
+
+    <div class="chat-body" id="chat-body">
+      <!-- Messages will appear here -->
+    </div>
+
+    <div class="chat-footer">  
+      <input type="text" id="user-input" placeholder="Type a message..." name="chat">
+      
+      <i class="fa-solid fa-microphone icon" id="micIcon" name="icon"></i>
+      <style>.icon {
+        font-size: 35px;
+        color: #0b7af0;
+        cursor: pointer;
+        transition: color 0.3s, transform 0.3s;
+        padding:09px;
+      }
+  
+      .icon:hover {
+        color: #0b7af0;
+        transform: scale(1.1);
+      }
+  
+      .icon.active {
+        color: red;
+        animation: pulse 1s infinite;
+      }
+  
+      @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+      }</style>
+   <script>
+    const micIcon = document.getElementById('micIcon');
+    const inputField = document.getElementById('user-input');
+    const chatContainer = document.getElementById('chat-container');
+    let micTimeout;
+  
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    let recognition;
+  
+    if (SpeechRecognition) {
+      recognition = new SpeechRecognition();
+      recognition.continuous = false;
+      recognition.interimResults = false;
+      recognition.lang = 'en-US';
+  
+      recognition.onresult = (event) => {
+        const transcript = event.results[0][0].transcript;
+        inputField.value = transcript;
+        sendMessage(); // Automatically send after speech
+      };
+  
+      recognition.onerror = (event) => {
+        console.error("Speech recognition error:", event.error);
+        micIcon.classList.remove('active');
+      };
+  
+      recognition.onend = () => {
+        micIcon.classList.remove('active');
+      };
+    } else {
+      alert("Sorry, your browser doesn't support speech recognition.");
+    }
+  
+    micIcon.addEventListener('click', () => {
+      micIcon.classList.toggle('active');
+  
+      if (micIcon.classList.contains('active')) {
+        recognition?.start();
+        clearTimeout(micTimeout);
+        micTimeout = setTimeout(() => {
+          recognition?.stop();
+          micIcon.classList.remove('active');
+        }, 8000);
+      } else {
+        recognition?.stop();
+        clearTimeout(micTimeout);
+      }
+    });
+  
+  
+    // Function to send and display the message
+    
+  </script>
+  
+      <button id="send-btn" onclick="getData()">
+        <i class="fas fa-paper-plane" style="   body {
+          font-family: Arial, sans-serif;
+          padding:5px;
+          margin: 0;
+          font-size: 30px;
+        }
+    
+        .icon {
+          font-size: 5vw; /* Responsive to screen width */
+          color: #333;
+        }
+    
+        @media (max-width: 600px) {
+          .icon {
+            font-size: 8vw; /* Larger on smaller screens */
+          }
+        }
+    
+        @media (min-width: 1200px) {
+          .icon {
+            font-size: 2em; /* Fixed size on large screens */
+          }
+        }"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="/static/js/sc2.js">
+   
+
+  </script>
+  <script>
+    const toggleBtn = document.getElementById("dark-toggle");
+  
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      toggleBtn.textContent = document.body.classList.contains("dark-mode")
+        ? "☀️ "
+        : "🌙 ";
+    });
+  </script>
+  
+</body>
+</html>
+

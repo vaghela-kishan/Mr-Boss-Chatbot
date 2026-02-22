@@ -1,0 +1,111 @@
+{%load static%}
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider Poster</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Post design here.......! */
+        .carousel-item img {
+            width: 85%;
+            height: 700px;
+            object-fit: cover;
+            padding-bottom: 2px;
+            padding-top: 2px;
+        }
+        p{
+            color: #fff;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .carousel-indicators li {
+            background-color: #fff;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+
+<div id="posterCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#posterCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#posterCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#posterCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="/static/images/chat4.png" class="d-block w-100" alt="Poster 1">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>Retrieval-Based Chatbots</h5>
+                <p>How they work: Select the most appropriate response from a predefined set.
+
+                    Technology: Use machine learning and NLP to match user intent to existing answers.
+                    
+                    Pros: Fast, reliable, less prone to errors.
+                    
+                    Cons: Cannot generate new responses; limited to predefined content.
+                    
+                    Example: FAQ bots in banking or telecom.
+                    
+                    
+                  
+                </p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="/static/images/new2.jpg" class="d-block w-100" alt="Poster 2">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>Generative Chatbots</h5>
+                <p>How they work: Generate responses word-by-word using deep learning models like GPT (Generative Pre-trained Transformer).
+
+                    Technology: Use large language models (LLMs), such as ChatGPT.
+                    
+                    Pros: Flexible, creative, context-aware.
+                    
+                    Cons: Requires more computing power; may generate incorrect or off-topic answers.
+                    
+                    Example: ChatGPT, Google Gemini.
+                    
+                    </p>
+            </div>
+        </div>
+        <div class="row">
+        <div class="carousel-item">
+            <img src="/static/images/new1.jpg" class="d-block w-100" alt="Poster 3">
+            <div class="carousel-caption d-none d-md-block">
+                <h5> Hybrid Chatbots</h5>
+                <p>How they work: Combine retrieval-based and generative approaches.
+
+                    Technology: Use rule-based systems for structured tasks and generative AI for complex, open-ended conversations.
+                    
+                    Pros: Balance between accuracy and flexibility.
+                    
+                    Cons: More complex to develop and maintain.
+                    
+                    Example: Customer service bots that handle both FAQs and natural conversation.</p>
+            </div>
+        </div>
+    
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#posterCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#posterCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<!-- Bootstrap 5 JS and Popper.js -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.0/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>

@@ -1,0 +1,96 @@
+{%load static%}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Mr.Boss Chatbot</title>
+        <!-- CSS FILES -->                
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,700;1,200&family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+        <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+        <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+        <link href="/static/css/tooplate-kool-form-pack.css" rel="stylesheet">
+</head>
+    
+    <body>
+
+      {%include 'header.html'%}
+        
+     <!-- start the register coding here..! -->
+           
+            <!-- Modal -->
+                      <section class="hero-section d-flex justify-content-center align-items-center " style="background-color:white;">
+                    
+                          <form action="" method="POST">
+                            {% csrf_token %}
+                              <input type="text" placeholder="Enter Name:" name="name"><br>
+                              <input type="email" placeholder="Enter Email:" name="email"><br>
+                              <input type="radio" name="r">Head
+                              <input type="radio" name="r">Leader
+                              <input type="radio" name="r">Programmer
+                              <br>
+                              <select name="lang" id=""><br><br>
+                                <option>PHP</option><br><br><br>
+                                <option>APS</option><br><br>
+                                <option>JSP</option><br><br>
+                                <option>Python</option>
+                        
+                              </select><br>
+                              <button>Submit</button><br>
+                              {% if messages %}
+                              <ul class="messages">
+                                  {% for message in messages %}
+                                  <li{% if message.tags %} class="{{ message.tags }}"{% endif %} style="color: red;">
+                                      {{ message }}
+                                  </li>
+                                  {% endfor %}
+                              </ul>
+                              {% endif %}
+  
+                          </form>
+                        <!-- <form method="post">
+                          {% csrf_token %}
+                          <label for="email">Enter Email:</label>
+                          <input type="email" name="email" required>
+                          <br><br>
+                          <input type="password" name="password" required>
+
+                          <button type="submit">Delete</button>
+                      </form>
+                    <table border="1" style="width:500px; ">
+
+                     <tr>
+                     <th>name</th>
+                     <th>pass</th>
+                     
+                     </tr>
+                     
+                      {%for i in data%}
+                    
+
+                      <tr>
+                        <td><input type="checkbox" name="selected_emails" value="{{ i.Email }}"></td>
+                        <td>{{i.Email}}</td>
+                        <td>{{i.pass1}}</td>
+                    
+                      </tr>
+                     {%endfor%}
+                    </table>                -->
+                    </section>
+                   <!-- Javascript file to call here........!-->
+        <script src="/static/js/jquery.min.js"></script>
+        <script src="/static/js/bootstrap.bundle.min.js"></script>
+        <script src="/static/js/countdown.js"></script>
+        <script src="/static/js/init.js"></script>
+
+    </body>
+</html>
+{% include 'footer .html' %}      
